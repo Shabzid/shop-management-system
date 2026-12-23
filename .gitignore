@@ -1,0 +1,6 @@
+login12.txt
+product.txt
+*.exe
+*.o
+bin/
+obj/
